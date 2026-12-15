@@ -1,0 +1,19 @@
+schema = 2
+base_model = "deepseek/deepseek-v4.1-flash-1214"
+name = "DeepSeek V4.1 Flash 1214 (EU)"
+
+[capabilities]
+reasoning = { supported = true, effort = ["none", "low", "medium", "high", "max"] }
+structured_output = true
+system_updates = true
+
+[limit]
+context = 1_048_576
+output = 64_000
+
+[cost.text.input]
+price = 0.33
+cache = { read = 0.066 }
+
+[cost.text.output]
+price = 1.32
